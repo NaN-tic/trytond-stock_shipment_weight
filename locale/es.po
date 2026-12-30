@@ -105,3 +105,19 @@ msgstr "El peso total de los movimientos del registro."
 msgctxt "view:stock.shipment.internal:"
 msgid "Measurements"
 msgstr "Medidas"
+
+msgctxt "field:stock.move,weight:"
+msgid "Weight"
+msgstr "Peso"
+
+msgctxt "field:stock.shipment.internal,weight_func:"
+msgid "Weight"
+msgstr "Peso"
+
+msgctxt "field:stock.shipment.out,weight_func:"
+msgid "Weight"
+msgstr "Peso"
+
+msgctxt "field:stock.shipment.out.return,weight_func:"
+msgid "Weight"
+msgstr "Peso"
